@@ -211,7 +211,7 @@ mesop==1.3.7
     # via veo-app (pyproject.toml)
 moviepy==2.2.1
     # via veo-app (pyproject.toml)
-msgpack==1.1.1
+msgpack==1.2.3
     # via
     #   cachecontrol
     #   mesop
